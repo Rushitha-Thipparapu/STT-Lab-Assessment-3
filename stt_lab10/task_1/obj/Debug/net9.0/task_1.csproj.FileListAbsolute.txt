@@ -1,0 +1,15 @@
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\bin\Debug\net9.0\task_1.exe
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\bin\Debug\net9.0\task_1.deps.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\bin\Debug\net9.0\task_1.runtimeconfig.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\bin\Debug\net9.0\task_1.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\bin\Debug\net9.0\task_1.pdb
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.AssemblyInfoInputs.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.AssemblyInfo.cs
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.csproj.CoreCompileInputs.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.sourcelink.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\refint\task_1.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.pdb
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\task_1.genruntimeconfig.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab10\task_1\obj\Debug\net9.0\ref\task_1.dll
